@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover guided whitewater rafting adventures for families, friends, and experienced paddlers with Down the River Rafting.">
+  <meta name="author" content="Javier Alexander Guillen Bonilla">
+  <title>Home | Down the River Rafting</title>
+  <link rel="stylesheet" href="styles/rafting.css">
+</head>
+<body>
+  <header>
+    <img class="logo" src="images/logo.png" alt="Down the River Rafting logo">
+    <nav aria-label="Main navigation">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="trips.html">Trips</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </header>
+
+  <main class="home-page">
+    <div class="hero home-hero">
+      <img src="images/hero.jpg" alt="A crew paddles a red raft through whitewater rapids">
+      <h1>Adventure Starts on the River</h1>
+    </div>
+
+    <section class="home-intro">
+      <div>
+        <h2>Find Your Next Adventure</h2>
+        <p>Trade your everyday routine for fresh air, moving water, and unforgettable moments. Our guides help families, friends, and experienced paddlers enjoy the river together.</p>
+      </div>
+      <a class="action-link" href="trips.html">Explore Our Rafting Trips</a>
+    </section>
+
+    <section class="home-offerings">
+      <h2>Discover the River With Us</h2>
+      <div class="offering-grid">
+        <article class="offering-card">
+          <img src="images/half-day-adventure.jpg" alt="A blue raft floats down a river between green mountains" width="380" height="285">
+          <div>
+            <h3>Adventure for Everyone</h3>
+            <p>Start with a scenic half-day trip, practice paddling with your guide, and discover the joy of exploring the outdoors with your family.</p>
+          </div>
+        </article>
+        <article class="offering-card">
+          <img src="images/big-mallard.jpg" alt="A team paddles a red raft through blue rapids" width="380" height="285">
+          <div>
+            <h3>Challenge Yourself</h3>
+            <p>Build teamwork and confidence on exciting rapids. Our guided adventures include safety instruction and opportunities to try something new.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div>
+        <h2>Stay in the Current</h2>
+        <p>Sign up for our newsletter to learn about rafting adventures, river tips, and upcoming trips.</p>
+        <p>This is a student website; the form does not send or store information.</p>
+      </div>
+      <form class="newsletter-form" id="newsletter-form" method="post">
+        <label for="newsletter-name">Full Name</label>
+        <input type="text" id="newsletter-name" name="name" autocomplete="name" required>
+        <label for="newsletter-email">Email Address</label>
+        <input type="email" id="newsletter-email" name="email" autocomplete="email" required>
+        <button type="submit">Sign Up</button>
+        <p id="newsletter-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Down the River Rafting | Javier Alexander Guillen Bonilla</p>
+    <nav class="socialmedia" aria-label="Social media">
+      <a href="https://www.facebook.com/"><img src="images/facebook.svg" alt="Facebook" width="28" height="28"></a>
+      <a href="https://www.instagram.com/"><img src="images/instagram.svg" alt="Instagram" width="28" height="28"></a>
+      <a href="https://www.youtube.com/"><img src="images/youtube.svg" alt="YouTube" width="28" height="28"></a>
+    </nav>
+  </footer>
+  <script>
+    document.getElementById("newsletter-form").addEventListener("submit", function (event) {
+      event.preventDefault();
+      document.getElementById("newsletter-status").textContent = "Thank you for your interest! This demo does not store your information.";
+      this.reset();
+    });
+  </script>
+</body>
+</html>
