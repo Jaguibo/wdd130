@@ -398,3 +398,181 @@ footer p {
   }
 }
 
+/* Home and Trips Pages */
+
+.home-hero h1 {
+  top: auto;
+  bottom: 24px;
+  background-color: var(--primary-color);
+}
+
+.home-intro, .trip-intro, .newsletter {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+  padding: 24px;
+  background-color: var(--secondary-color);
+}
+
+.home-intro h2, .newsletter h2 {
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+.trip-intro h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.action-link, .newsletter-form button {
+  display: block;
+  padding: 14px 18px;
+  background-color: var(--primary-color);
+  color: #fff;
+  font: inherit;
+  font-weight: bold;
+  text-decoration: none;
+  text-align: center;
+  border: 0;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.action-link:hover, .newsletter-form button:hover {
+  background-color: var(--accent1-color);
+}
+
+.home-offerings, .trip-list, .trip-comparison {
+  padding: 24px;
+  background-color: #fff;
+  border: 1px solid #bdceca;
+}
+
+.offering-grid, .trip-grid {
+  display: grid;
+  gap: 20px;
+}
+
+.offering-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.trip-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.offering-card, .trip-card {
+  background-color: var(--accent2-color);
+  border: 1px solid #bdceca;
+}
+
+.offering-card img, .trip-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.offering-card div, .trip-card div {
+  padding: 16px;
+}
+
+.offering-card h3, .trip-card h3 {
+  color: var(--primary-color);
+  font-family: var(--heading-font);
+  margin-bottom: 8px;
+}
+
+.trip-details {
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: var(--primary-color);
+  margin-bottom: 8px;
+}
+
+.newsletter p + p {
+  margin-top: 12px;
+  font-size: 0.9rem;
+}
+
+.newsletter-form {
+  display: grid;
+  gap: 8px;
+}
+
+.newsletter-form label {
+  font-weight: bold;
+}
+
+.newsletter-form input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #657b7e;
+  border-radius: 4px;
+  background-color: #fff;
+  color: var(--accent1-color);
+  font: inherit;
+}
+
+.newsletter-form button {
+  margin-top: 6px;
+}
+
+.newsletter-form :focus-visible, .table-scroll:focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 3px;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+.trip-comparison table {
+  width: 100%;
+  min-width: 580px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.trip-comparison caption {
+  padding-bottom: 12px;
+  text-align: left;
+}
+
+.trip-comparison th, .trip-comparison td {
+  padding: 12px;
+  border: 1px solid #bdceca;
+}
+
+.trip-comparison thead th {
+  background-color: var(--primary-color);
+  color: #fff;
+}
+
+.trip-comparison tbody tr:nth-child(even) {
+  background-color: var(--accent2-color);
+}
+
+.table-note {
+  margin-top: 16px;
+}
+
+@media (max-width: 800px) {
+  .trip-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .home-intro, .trip-intro, .newsletter,
+  .offering-grid, .trip-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .home-intro, .trip-intro, .newsletter,
+  .home-offerings, .trip-list, .trip-comparison {
+    padding: 16px;
+  }
+}
